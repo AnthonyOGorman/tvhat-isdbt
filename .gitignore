@@ -1,0 +1,7 @@
+# Sony's SDK has no licence that allows passing it on: never commit it, or a program built from it.
+/sdk/
+/tvhat
+*.o
+*.ts
+*.ko
+*.dtbo

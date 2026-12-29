@@ -1,0 +1,18 @@
+/dts-v1/;
+/plugin/;
+
+// Diagnostic binding only. The header uses SPI1, PH5 (CE0), not PH9 (CE1).
+&spi1_cs_pin {
+    pins = "PH5";
+};
+
+&spi1 {
+    #address-cells = <1>;
+    #size-cells = <0>;
+    status = "okay";
+    tuner@0 {
+        compatible = "mangopi,ew100-probe";
+        reg = <0>;
+        spi-max-frequency = <4000000>;
+    };
+};
