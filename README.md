@@ -6,6 +6,9 @@ The Raspberry Pi TV HAT is sold for DVB-T/T2, and Linux's `cxd2880` driver suppo
 not to work in Japan. The Sony CXD2880 chip on it **can** receive ISDB-T. This project switches that on and gives you the
 full-HD transport stream.
 
+If your TV HAT finds no channels in Japan with Tvheadend, `w_scan` or `dvbv5-scan`, this is why: they use the DVB-T/T2
+driver, and Japanese terrestrial TV (地デジ, chideji) is ISDB-T.
+
 ```
 $ ./tvhat scan 19
 ch19  509.143 MHz   -43.9 dBm  LOCKED  SNR 29.9 dB
